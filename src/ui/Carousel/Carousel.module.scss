@@ -1,0 +1,41 @@
+.carousel {
+  width: 100%;
+  position: relative;
+  min-height: 450px;
+  margin: 0 auto;
+  .wrapper {
+    position: relative;
+    padding: 0 40px;
+  }
+
+  .arrow {
+    font-size: 36px;
+    color: white;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    z-index: 10;
+    transition: opacity 0.3s;
+    border-radius: 50%;
+    &.left {
+      left: 20px;
+    }
+
+    &.right {
+      right: 20px;
+    }
+
+    &:hover {
+      opacity: 0.8;
+    }
+  }
+
+  .carouselItems {
+    display: flex;
+    gap: 25px;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+    padding: 20px 3px;
+  }
+}

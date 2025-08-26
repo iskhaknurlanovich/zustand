@@ -1,0 +1,24 @@
+.carouselSection {
+  display: flex;
+  flex-direction: column;
+  padding-block: 40px;
+  .carouselTitle,
+  h1,
+  p {
+    color: white;
+  }
+  .carouselTitle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    h1 {
+      font-size: 23px;
+    }
+  }
+}
+.skeletons {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-block: 30px;
+}

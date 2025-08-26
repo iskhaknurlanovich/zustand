@@ -1,0 +1,32 @@
+.movie {
+  padding-block: 40px;
+  color: white;
+  h1 {
+    text-align: center;
+    padding-block: 0 30px;
+  }
+  .movieTop {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding-block: 20px;
+    .selects {
+      display: flex;
+      gap: 5px;
+      select {
+        padding: 10px;
+        border-radius: 20px;
+        background-color: gray;
+        color: white;
+        border: none;
+      }
+    }
+  }
+}
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px 40px;
+  justify-content: center;
+}
